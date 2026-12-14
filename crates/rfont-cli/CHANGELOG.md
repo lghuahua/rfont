@@ -7,6 +7,35 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-14
+
+### Added
+
+- SVG 文本按字符输出为 symbol，便于当图标使用
+- CLI 支持 svg 子命令
+- Web 与桌面端支持编辑元信息并提示授权限制
+- CLI 支持编辑字体元信息
+- CLI 支持 TTC 字面选择与提取
+- 落地子集化表策略与输出格式枚举
+
+### Changed
+
+- 收敛字体加载 API 与依赖
+- 三端复用 FontInfo serde DTO
+- 统一字体信息提取并补充名称与格式字段
+
+### Chores
+
+- *(docs)* 更新 CHANGELOG 添加相关链接部分
+
+### Fixed
+
+- 消除 cargo doc 的构建警告
+- 使用 unwrap_or 替代 map_or 以简化代码
+
+
+
+
 ## [0.3.0] - 2026-07-20
 
 ### Changed

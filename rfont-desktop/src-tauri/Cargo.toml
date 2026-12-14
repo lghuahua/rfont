@@ -1,6 +1,6 @@
 [package]
 name = "rfont-desktop"
-version = "0.1.0"
+version = "0.2.0"
 description = "Desktop application for rfont - font subsetting tool"
 authors = ["lghuahua"]
 edition = "2021"

@@ -7,6 +7,34 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-14
+
+### Added
+
+- Web 与桌面端支持导出 SVG
+- Web 与桌面端支持编辑元信息并提示授权限制
+- Web 与桌面端支持 TTC 字面选择
+- 落地子集化表策略与输出格式枚举
+
+### Changed
+
+- 收敛字体加载 API 与依赖
+- 三端复用 FontInfo serde DTO
+- 统一字体信息提取并补充名称与格式字段
+
+### Chores
+
+- *(docs)* 更新 CHANGELOG 添加相关链接部分
+
+### Fixed
+
+- 消除 cargo doc 的构建警告
+- 对齐桌面端 Tauri npm 包与 Rust crate 版本
+- 三端按解析结果展示字体格式与名称明细
+
+
+
+
 ## [0.1.0] - 2026-07-20
 
 ### Added

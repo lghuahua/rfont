@@ -7,6 +7,33 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-14
+
+### Added
+
+- 支持编辑字体元信息
+- 落地子集化表策略与输出格式枚举
+
+### Changed
+
+- 收敛字体加载 API 与依赖
+- *(sfnt)* 统一 SFNT 重组并修正目录与校验和
+- *(rfont-core)* 优化字形映射表遍历逻辑
+
+### Chores
+
+- *(docs)* 更新 CHANGELOG 添加相关链接部分
+
+### Fixed
+
+- 加固不可信字体输入的解析边界
+- *(cmap)* 按固定优先级查询子表并修复格式解析
+- *(name)* 修正名称标签错位并统一多平台解码
+- *(macros)* 元组结构体派生读取使用已解析字段值
+
+
+
+
 ## [0.3.0] - 2026-07-20
 
 ### Added

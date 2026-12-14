@@ -7,6 +7,39 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-14
+
+### Added
+
+- Web 与桌面端支持编辑元信息并提示授权限制
+- CLI 支持编辑字体元信息
+- 支持编辑字体元信息
+- CLI 支持 TTC 字面选择与提取
+- 支持解析 TTC 字体集合并提取字面
+- 落地子集化表策略与输出格式枚举
+- *(font)* 添加从内存字节加载字体的方法，支持 TTF、WOFF 和 WOFF2
+
+### Changed
+
+- 收敛字体加载 API 与依赖
+- 三端复用 FontInfo serde DTO
+- 统一字体信息提取并补充名称与格式字段
+- *(sfnt)* 统一 SFNT 重组并修正目录与校验和
+
+### Chores
+
+- *(docs)* 更新 CHANGELOG 添加相关链接部分
+
+### Fixed
+
+- 兼容 wasm 环境的子集时间戳
+- 加固不可信字体输入的解析边界
+- *(name)* 修正名称标签错位并统一多平台解码
+- 使用 unwrap_or 替代 map_or 以简化代码
+
+
+
+
 ## [0.3.0] - 2026-07-20
 
 ### Added

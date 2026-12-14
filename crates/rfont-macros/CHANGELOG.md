@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-14
+
+### Chores
+
+- *(docs)* 更新 CHANGELOG 添加相关链接部分
+
+### Fixed
+
+- *(macros)* 元组结构体派生读取使用已解析字段值
+
+
+
+
 ## [0.3.0] - 2026-07-20
 
 ### Added
